@@ -2,11 +2,16 @@
 	"name": "svelte-tui-monorepo",
 	"private": true,
 	"type": "module",
-	"workspaces": ["packages/*", "examples/*"],
+	"workspaces": [
+		"packages/*",
+		"examples/*"
+	],
 	"scripts": {
 		"test": "bun --filter svelte-tui test",
 		"check": "svelte-check --tsconfig ./tsconfig.json",
-		"build:examples": "bun --filter './examples/*' build"
+		"build:examples": "bun --filter './examples/*' build",
+		"release": "cp README.md LICENSE packages/svelte-tui/ && cd packages/svelte-tui && npm publish --access public",
+		"release:dry": "cp README.md LICENSE packages/svelte-tui/ && cd packages/svelte-tui && npm publish --access public --dry-run"
 	},
 	"devDependencies": {
 		"@types/bun": "latest",

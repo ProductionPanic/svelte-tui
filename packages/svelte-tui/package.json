@@ -28,7 +28,7 @@
 		"./package.json": "./package.json"
 	},
 	"bin": {
-		"svelte-tui": "./src/cli.ts"
+		"svelte-tui": "src/cli.ts"
 	},
 	"files": [
 		"src",
@@ -36,8 +36,7 @@
 		"LICENSE"
 	],
 	"scripts": {
-		"test": "bun test --conditions=browser",
-		"prepack": "cp ../../README.md ../../LICENSE ."
+		"test": "bun test --conditions=browser"
 	},
 	"engines": {
 		"bun": ">=1.2"
@@ -51,5 +50,9 @@
 	"devDependencies": {
 		"@types/bun": "latest",
 		"svelte": "^5.60.0"
+	},
+	"homepage": "https://github.com/ProductionPanic/svelte-tui#readme",
+	"bugs": {
+		"url": "https://github.com/ProductionPanic/svelte-tui/issues"
 	}
 }

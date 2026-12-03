@@ -5,7 +5,7 @@ them to the terminal with flexbox layout, focus and keyboard handling, and a set
 components: lists, tables, text inputs, scrollable views, spinners, progress bars and a help footer.
 Apps run on [Bun](https://bun.sh) and can be compiled to a single executable.
 
-![The file browser example: browsing folders, previewing and scrolling a file, filtering, renaming](docs/demo.gif)
+![The file browser example: browsing folders, previewing and scrolling a file, filtering, renaming](https://raw.githubusercontent.com/ProductionPanic/svelte-tui/main/docs/demo.gif)
 
 ```svelte
 <script lang="ts">
@@ -53,7 +53,7 @@ Or build from your own script with `build()` / `sveltePlugin()` from `svelte-tui
 
 ## Examples
 
-Each is a small app in [`examples/`](examples):
+Each is a small app in [`examples/`](https://github.com/ProductionPanic/svelte-tui/tree/main/examples):
 
 - **files**: a file browser. Browse folders, preview files, open them in `$EDITOR`, rename, delete
   (files and empty folders only), filter, toggle dotfiles.
@@ -282,4 +282,4 @@ The framework lives in `packages/svelte-tui`: public API in `src/index.ts`, comp
 
 ## License
 
-[MIT](LICENSE)
+[MIT](https://github.com/ProductionPanic/svelte-tui/blob/main/LICENSE)
