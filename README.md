@@ -5,6 +5,8 @@ them to the terminal with flexbox layout, focus and keyboard handling, and a set
 components: lists, tables, text inputs, scrollable views, spinners, progress bars and a help footer.
 Apps run on [Bun](https://bun.sh) and can be compiled to a single executable.
 
+![The file browser example: browsing folders, previewing and scrolling a file, filtering, renaming](docs/demo.gif)
+
 ```svelte
 <script lang="ts">
 	import { Box, List, Text, KeyHelp } from 'svelte-tui';
@@ -272,6 +274,7 @@ bun install
 bun run test      # framework tests (packages/svelte-tui)
 bun run check     # type-check everything
 bun run build:examples
+docs/make-demo.sh # re-record docs/demo.gif (needs vhs)
 ```
 
 The framework lives in `packages/svelte-tui`: public API in `src/index.ts`, components in
