@@ -1,0 +1,17 @@
+{
+	"name": "svelte-tui-monorepo",
+	"private": true,
+	"type": "module",
+	"workspaces": ["packages/*", "examples/*"],
+	"scripts": {
+		"test": "bun --filter svelte-tui test",
+		"check": "svelte-check --tsconfig ./tsconfig.json",
+		"build:examples": "bun --filter './examples/*' build"
+	},
+	"devDependencies": {
+		"@types/bun": "latest",
+		"svelte": "^5.60.0",
+		"svelte-check": "^4.7.9",
+		"typescript": "^5"
+	}
+}

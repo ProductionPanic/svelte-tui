@@ -1,0 +1,3 @@
+[test]
+# Compile .svelte files (fixtures and svelte-tui's own components) against the terminal renderer.
+preload = ["./src/preload.ts"]

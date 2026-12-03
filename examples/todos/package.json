@@ -1,0 +1,13 @@
+{
+	"name": "example-todos",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "svelte-tui dev src/main.ts",
+		"build": "svelte-tui build src/main.ts --compile --outfile dist/todos"
+	},
+	"dependencies": {
+		"svelte": "^5.60.0",
+		"svelte-tui": "workspace:*"
+	}
+}
