@@ -42,8 +42,13 @@ describe('List', () => {
 		app = render(Picker, { width: 30, height: 8 });
 		app.type('/42');
 		expect(app.frame()).toContain('1/50');
-		app.press('Enter', 'Enter'); // keep filter, then pick
+		app.press('Enter'); // keeps the filter, picks nothing yet
+		expect(app.frame()).toContain('1/50');
+		expect(app.frame()).toContain('picked: nothing');
+		app.press('Enter');
 		expect(app.frame()).toContain('picked: item 42');
+		app.press('Escape'); // clears the filter
+		expect(app.frame()).not.toContain('1/50');
 	});
 
 	test('KeyHelp shows the focused list hints, with overrides, and follows its mode', () => {

@@ -93,11 +93,14 @@
 
 	function keys(e: KeyEvent) {
 		if (filtering) {
+			// Enter and Escape only end filtering; they must not also select or bubble up.
 			if (e.key === 'Escape') {
 				filtering = false;
 				filter = '';
+				return e.stopPropagation();
 			} else if (e.key === 'Enter') {
 				filtering = false;
+				return e.stopPropagation();
 			} else if (!['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown'].includes(e.key)) {
 				const next = editKey({ value: filter, cursor: Infinity }, e);
 				if (!next) return onkeydown?.(e);
