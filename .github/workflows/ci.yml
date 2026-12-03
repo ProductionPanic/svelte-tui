@@ -4,14 +4,7 @@ on:
   push:
     branches: [main]
   pull_request:
-  # Run by hand from the Actions tab, optionally on macOS too. macOS isn't run
-  # automatically: on private repos its minutes count 10× against the quota.
   workflow_dispatch:
-    inputs:
-      macos:
-        description: Also run on macOS
-        type: boolean
-        default: false
 
 # A newer push to the same branch cancels the older run.
 concurrency:
@@ -23,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: ${{ fromJSON(inputs.macos && '["ubuntu-latest", "macos-latest"]' || '["ubuntu-latest"]') }}
+        os: [ubuntu-latest, macos-latest]
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
