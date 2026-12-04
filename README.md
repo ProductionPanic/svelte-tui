@@ -16,7 +16,7 @@ Apps run on [Bun](https://bun.sh) and can be compiled to a single executable.
 
 <Box border="round" title="Hello" padding={1}>
 	<Text>Count: <Text bold color="green">{count}</Text></Text>
-	<List items={['one', 'two', 'three']} onselect={() => count++} />
+	<List items={['one', 'two', 'three']} grow={1} onselect={() => count++} />
 	<KeyHelp />
 </Box>
 ```
